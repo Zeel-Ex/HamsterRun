@@ -9,7 +9,9 @@
 			"Type": "Runtime",
 			"LoadingPhase": "Default",
 			"AdditionalDependencies": [
-				"Engine"
+				"Engine",
+				"UINavigation",
+				"CoreUObject"
 			]
 		}
 	],
@@ -78,8 +80,8 @@
 			"Enabled": false
 		},
 		{
-			"Name": "WindowsMoviePlayer",
-			"Enabled": false
+			"Name": "PreLoadScreenMoviePlayer",
+			"Enabled": true
 		}
 	]
 }
