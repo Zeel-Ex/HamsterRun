@@ -1,0 +1,2 @@
+# Track DLLs (e.g., NVIDIA DLSS / Streamline ThirdParty binaries) in Git LFS
+*.dll filter=lfs diff=lfs merge=lfs -text

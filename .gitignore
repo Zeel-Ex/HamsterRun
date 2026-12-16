@@ -50,6 +50,10 @@ SourceArt/**/*.tga
 Binaries/*
 Plugins/**/Binaries/*
 
+# Whitelist ThirdParty plugin binaries (DLSS, Streamline, etc.)
+!Plugins/**/Binaries/ThirdParty/
+!Plugins/**/Binaries/ThirdParty/**
+
 # Builds
 Build/*
 
